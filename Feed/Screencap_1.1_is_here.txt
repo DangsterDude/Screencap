@@ -1,0 +1,8 @@
+Screencap 1.1 is here
+By Screencap - 12/19/2026
+
+Screencap 1.1 is now available for download in the Settings tab of Screencap WebMenu. This version:
+ 
+-Gets rid of the Screencap Menu
+-Replaces the Screencap Menu button with the Screencap WebMenu button
+-Uses clones for the screenshot and Screencap WebMenu buttons, reducing the sprite count to 1 (without the optional flash effect)
